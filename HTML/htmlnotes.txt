@@ -1,0 +1,29 @@
+
+
+--> Date : 4/12/26
+
+----> HTML Structure : in html every thing treat it as Tags 
+
+          <> (Angular bracket)  </>(Closed Angular bracket)
+         open tag                closed tag  
+
+    
+    ---> web page is treated as document on the browser 
+
+     <!DOCTYPE html> --- giving the instruction to the browser  using HTML standards 
+     <html lang="en"> -- root element / entry to the house --- lang attribute , en-english 
+     <head>  --  it is going internal information about the webpage 
+      <meta  charset = "UTF-8"> -- it  setup encoding (Unicode transition formate) -- convert th text into the byte code (0,1)
+      <meta name ="viewport" content ="width=device-width" intial-scale =1.0>
+       ---> name ="viewport" -- the area of a page  , content ="width=device-width" -- auto set th width of the page
+        ---> intial-scale =1.0 -- adding the zooming functionality
+      <title></title> --- brower title name , browser tab name
+     </head>
+     <body>    --- the content is displayed here
+     </body>
+     </html>  --- root ended / exit  from the house 
+
+
+     ----- when your going to write html in a file make sure the file is saved with .html extention 
+              
+   ---- To get the structure enter shift + 1(!)  enter you get bloier plate code 

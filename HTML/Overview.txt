@@ -1,0 +1,147 @@
+—---> FS - Basics – 2608 
+   
+  —---> Date : 3/12/26
+
+
+—--> MIN - 30 to 35   , MAX - 45 days
+
+
+
+
+—----> HTML , CSS , JS  
+ 
+ 
+—----> Web Development : The process of creating  maintaining   web application    
+          
+                Ex :  Flipkart , amazon , google , youtube  , Instagram 
+          
+   What we can develop by using these web technologies 
+   
+   — E - Commerce website 
+   –    Business Websites 
+  –  Students Application 
+
+
+
+  —--> Web technologies  — Frontend development  , Backend Development  
+ 
+    
+—-> Internet  :  is a world wide network source connecting millions of mobile phones , servers  , Computer  to communicate and share the information   to the different parts of the globe  
+  
+  —> Browser : Software application used to access , interact with the website over the internet   
+   
+            Ex :    Morzilla , chrome  , edge , opera , brave 
+
+
+ —->  Website :  A collection of related web pages  where we we access the information  
+            
+          Ex :  Amazon , Youtube 
+   
+            —-> Web page  :  A single document or A page store information  
+                     
+Ex :  Amazon – home , shopping , order  , account  
+
+
+
+—-> Search engine :  Online search service  which let the user to search a website over the internet   
+  And user is going to type key words server in response display the relevant pages or information  
+  
+   Ex :  User typed google  —  the browser sends the request to the google server  
+                It accept the request , process the request in response it sends the data 
+
+ Search engine :  google , yahoo , Bing 
+   
+→ URL –  Uniform resource locator   — our website address
+    
+     Ex : www.amazon,com   , https://amazon.com
+          
+           Www – World wide web    https - a communication protocol 
+            Amazon -  domain name  
+            .com - domain extension  .in , .org 
+
+
+
+  —- Whenever we are access any website we see lot of element – text , images , videos 
+
+
+  —- Client  side   : a device or a application access the webpage – from the client side a request is raised  
+           
+Ex :  user opened a browser  searched for a website (youtube).
+
+
+— Server side :   A service https which process the  request and accepts the request and send a response  – the youtube website is displayed 
+
+
+
+
+
+
+—--> FS-Development – we are creating some  visible part of website  
+          Elements  – buttons   , text , images , videos  
+         
+—--> Backend development  — process the data  , authentication ,  validation 
+                 
+User  name 
+Password validation  
+ 
+Form validations 
+        
+
+—-> We need three main thing for web development  
+    
+      1 . a code environment to write and manage the code —- VS code   
+       2 . A browser - Chrome , Edge    
+       3 . A folder - where we structure our project files        
+
+
+
+
+---> Date : 4/12/26  
+      
+      —-> FS - Technologies 
+          
+HTML : Hypertext markup language    
+     It will provide a structure for a web page   , which helps the developer to display the  content on the web page
+
+What is programming language  
+    → Set of instruction given to the computer to perform based up on the Conditions 
+           
+    Ex : When you build a house we need a design / sketch  
+         
+CSS :  Cascading stylesheet – it applies the styles to our web page 
+ 
+    Ex : Painting the house , fixing the  windows to our house 
+
+
+Javascript :   To make the  web pages interactive we Use JS  
+           
+                      Ex :  Light on / off , Fans are running  
+
+
+
+
+—--> HTML : Hypertext markup language which provides a structure to a web page , display the content over the web page  
+   
+        
+—-> we are using a environment  where we can practice  
+         
+    IDE (Integrated Development Environment) – VS Code 
+   
+—--->  IDE Setup 
+         
+      – Open Chrome search VS Code   
+               
+      – Open this link https://code.visualstudio.com/ 
+       
+      – After installation open Vs Code go to extensions install  live server 
+
+
+
+—-->  Create a folder give it a name (From the file explorer , Vs code )
+----> Open the floder from the vs code start  creating , writing the things 
+
+
+
+
+                        
+   
