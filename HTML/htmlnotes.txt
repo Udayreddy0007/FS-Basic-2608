@@ -27,3 +27,57 @@
      ----- when your going to write html in a file make sure the file is saved with .html extention 
               
    ---- To get the structure enter shift + 1(!)  enter you get bloier plate code 
+
+
+-----> Date  :  07/12/26 
+
+
+  ----> HTML Element  :  The tags which gives complete information we call it as HTML Element  
+              
+               <>content</> --- HTML element 
+            
+      
+  -----> HTML Tags  : 
+
+
+      1 . Heading tags : (h1 to h6) : 
+
+            which displays headings over the webpage    
+
+            <h1>content</h1> -- h1 element 
+            <h2>content</h2> 
+            <h3>content</h3> 
+            <h4>content</h4> 
+            <h5>content</h5> 
+            <h6>content</h6>     
+
+  ----> Note : Please dont use heading tags for different fontsizes we have some properties 
+              in css to increase and decrease the font sizes 
+
+      
+      2. Paragraph tag : Displays information , text under an heading for a image  
+                
+                <p>Content</p>
+
+      ---> Comments in HTML : We use this comments to make a line understandable
+                by writing some information about the code 
+
+          <!-- comments are wrriten here -->  --- ctrl + / -- shortcut
+
+
+      ---> HTML Text tags :  
+
+          <b></b> --- for blod text  
+          <strong></strong> --  semantic blod text 
+          <i></i> -- for italic text 
+          <em></em> --  emphazise Italic text 
+          <ins></ins> -- semantic underline line for  the text 
+          <small></small> -- small text  
+          <u></u>-- adds the underline to the text
+          <del></del>  -- strikeThrough line on the text 
+          <s><s> -- sematic strikethrough
+          <mark></mark> --- highlighting the word with yellow color 
+          <sup></sup> -- adding the supertext  -- for Maths formulas 
+          <sub></sub> -- adding the subtext -- for chemical we use it  
+
+---> For duplicate content or words use lorem and specify the words in numbers
