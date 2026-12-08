@@ -81,3 +81,65 @@
           <sub></sub> -- adding the subtext -- for chemical we use it  
 
 ---> For duplicate content or words use lorem and specify the words in numbers
+
+
+---> Date : 8/12/26 
+  
+----> Link Tags  :    
+         
+     --- Image tag : This  is used to display an image on the webpage   
+       
+           
+             <img  src = "paste the image address" alt="alternative text is wrriten here"  >
+
+             src -- source attribute    
+             alt -- alternative attribute
+
+             img - HTML attribute 
+
+        --- HTML Attribute : A tag which provide some additional information  
+
+           
+    --- Video tag : This tag is used to display  a video on a web page 
+
+      
+            <video >
+            <source src = "video address"> 
+            </video>
+
+    ---  For the videos  explore this page    https://www.pexels.com/videos/
+
+
+
+  --- Hyperlinks  : This allow us to navigate between the source page and the destination page 
+
+
+        anchor tag helps us to create hyperlinks  
+          
+           <a href="linked page address">Clickable text</a> 
+             
+               href -- hyper reference which connect the page with the specified address
+
+      
+
+      --- if you want to display the content in the next line we have to use break the line tag 
+
+          <br>
+          <br><br> -- if you want to  see some space btw the both lines
+
+
+    ----> favicon -- used to add an icon just before  our browser title tab name for better branding , visibility ,
+               easy search  
+
+            
+            <link rel ="icon" href="favicon.png" > 
+
+            link tage is used to link resource 
+            rel -- attribute used to specify the realtion 
+            href -- linked resource address 
+
+      ---- Note favicon  is decalred inside the head tag  
+
+      ----> Explore this site for Favicon icon --- https://www.flaticon.com/
+
+        
