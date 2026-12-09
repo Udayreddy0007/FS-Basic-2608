@@ -142,4 +142,43 @@
 
       ----> Explore this site for Favicon icon --- https://www.flaticon.com/
 
+
+  ---> Date : 09/12/26
+
+
+
+  -----> List tags : which helps the developer to dispaly set realted items 
+
+
+       ---> ordered list  : When the sequence matters we are using it  
+
+           <ol> --- ordered list 
+            <li>Content</li>  --- list items 
+           </ol>
+
+        ---> Unordered list : When the sequence doesn't matters we are using it 
+
+          <ul>
+            <li></li> -- individual list item
+          </ul>
+
+
+      ----> Nested list : placing a list inside another list 
+
+         <ol>
+         <li> item--1  --- parent item 1
+         <ul>
+         <li></li> -- sub items of item 1
+         </ul>
+         </li>
+         <li> item--2</li>
+         <li>item--3</li>
+         <ol>
+
+    
+    ----> Description list -- This list is used when the developer wants to display some and their meanings  
         
+           <dl> -- description list if you want to display the description of terms 
+              <dt></dt> -- description term used to display the terms 
+              <dd></dd>  -- to add / display the meaning of terms 
+           </dl>
