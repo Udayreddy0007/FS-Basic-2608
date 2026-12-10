@@ -182,3 +182,48 @@
               <dt></dt> -- description term used to display the terms 
               <dd></dd>  -- to add / display the meaning of terms 
            </dl>
+
+
+
+
+
+-----> Date : 10/12/26
+
+
+       ---> Table ---  Its helps the developer to display content in the form of tables 
+
+         --- generally table contains rows and columns  
+
+  ---> <table  border="2">  --- Tells the browser the data is displayed in the form of tables 
+           <tr>   --- table row which allow the developer to create a row
+              <th>name</th>  --- table header which allow  developer to create a column name 
+               <th>subject</th> 
+                <th>marks</th> 
+           </tr>
+           <tr>
+           <td>Uday</td>  --- table data which allows the developer to display data according to the columns names 
+           <td>HTML</td>
+           <td>20</td>
+           </tr>
+
+         </table>
+
+
+Note : Border is an HTML attribute which adds the layout for the table 
+         for that attribute we have to define a numeric value  
+              that Value is  thickness of the line 
+
+  
+
+  ------> colspan : it occupies the cells horizentally 
+        
+            colspan = "4"  -- it gonna occupy 4 columns / cells space horizentally(from left to right )
+
+        
+  -----> Rowspan : it occcupies the cells Vertically 
+              
+              rowspan ="2" -- it gonna occupy 2 rows space Vertically(from top to bottom)
+
+
+
+      ----> <
