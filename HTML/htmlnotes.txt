@@ -226,4 +226,41 @@ Note : Border is an HTML attribute which adds the layout for the table
 
 
 
-      ----> <
+      ----> <thead></thead> --- to structure the columns wehave to palce the th tags inside the thead tag 
+           
+        ---> <tbody></tbody> --- where the main content is structured and displayed 
+                       we place td tags    
+
+         ----> <tfoot></tfoot> --- if you want show some total values  of any columns 
+
+
+
+  ----> Date : 11/12/26
+
+
+     ----> Form :  Collecting different types of data 
+                      and displayed on the page  
+
+            ex : student forms   , registration forms  , Employee form 
+
+
+         --> text  : we can store text ex : name = uday 
+         --> phone number : we can store numbers 
+         --> check box / True or false  :  accept or deny 
+        ---> options : giving choice to select 
+        --> radio button : select a option 
+        --> password : the form hide the text 
+        --> date/time : alllowing the user to select date and time   
+        ---> color : allow the user to select a color 
+        ---> Button : three type submit , delete , Reset 
+        ---> image , file 
+
+        ----> label tag : is used to add a name to a field  
+         
+         --- <label>field name </label> 
+
+
+         <form>
+              <label></label>
+              <input type="text">
+         </form>
