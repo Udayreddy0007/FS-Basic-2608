@@ -264,3 +264,70 @@ Note : Border is an HTML attribute which adds the layout for the table
               <label></label>
               <input type="text">
          </form>
+
+
+  
+  ----> Date : 14/12/26
+
+
+   ---> fieldset -- where we are placing group of elements that are related to form  
+                    and it's gonna addd the border around the form 
+         <form>
+                <fieldset>
+                   <!--place the html form elements  -->
+                </fieldset>
+          </form>
+        
+
+      ---> legend -- which adds the caption to our form / heading to our form 
+                       it should be placed inside fieldset 
+
+                  <legend>
+                  caption
+                  </legend>
+
+  
+
+  -----> Form attribute  : There are some attributes we use to control the form 
+
+     1 . for attribute : this attribute is used for labels
+                         to connect with the inputs which have unique id
+
+                    ex : 
+
+                    <label for="studentname">Name </label>
+                    <input type="text">
+      
+      2 .  id attribute : This attribute is used to give an unique id for input so that it can connect with
+                           label 
+          
+          NOTE : for , id both values must be same 
+
+          ex : 
+                       <label for="studentname">Name </label>
+                    <input type="text" id="studentname">
+
+
+      3 . Required attribute : This attribute make an input mandatory 
+                         without providing the deatils to that required input browser wont allow to submit the form 
+                     
+                       <label>Enter Name </label>
+                        <input type="text" required>
+
+  
+
+  -----> Container tags
+    
+        1 . div tag : When the developer want to apply same style to multiple elements 
+                   instead of selecting the elements manually we place them inside a container  
+
+              <div>
+                // we can decalre the HTML elements here
+              </div> 
+
+        2 . span tag : When the developer wants to apply unique style to a single element 
+                               that element is placed inside a container 
+
+                <span>
+                // we can declare the HTML element
+                </span>

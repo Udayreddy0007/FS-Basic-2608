@@ -6,17 +6,21 @@
     <title>Student form </title>
 </head>
 <body>
-
-    <h1>Please enter your details </h1>
+    <h1 >Please enter your details </h1>
+    <div >
     <form>
-        <label for="name">Name</label>
-        <input id="name" type="text" placeholder="Ex: uday">
+        <fieldset>
+            <legend>Student Details</legend>
+        <span>
+        <label type="text" for="name">Name</label>
+        </span>    
+        <input id="name" type="text" placeholder="Ex: uday" required>
         <br><br>
-        <label>DOB</label>
-        <input type ="date">
+        <label for="dob">DOB</label>
+        <input type ="date" id="dob">
         <br><br>
-        <label>Mobile number</label>
-        <input type="number">
+        <label for="mb">Mobile number</label>
+        <input id="mb" type="number">
 
         <br><br>
         <label>Address</label>
@@ -55,7 +59,8 @@
         <br><br>
         <button type="submit">Post</button>
          <button type="reset">Clear Form</button>
+         </fieldset>
     </form>
-    
+    </div>
 </body>
 </html>
