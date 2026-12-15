@@ -331,3 +331,54 @@ Note : Border is an HTML attribute which adds the layout for the table
                 <span>
                 // we can declare the HTML element
                 </span>
+
+
+
+------> Date : 15/12/26
+  
+     
+  ------> Semantic HTML : Is used to provide a structured  and information about a webpage 
+       
+         --> Semantic tags :
+
+         -- Header :  Display website title and introduction 
+           
+              <header>
+              </header>
+
+         -- navigation : Display the navigation links 
+
+            <nav></nav>
+
+         -- main : Contains the primary webpage content 
+
+             <main></main>
+
+         -- Section : Groups related content 
+            
+            <section></section> 
+
+         -- article : used to display independent and self-contained content 
+            
+              <article></article>
+         -- aside : This helps to display the addtionla information to the main content 
+           
+              <aside></aside>
+            
+         -- footer : this tag used to display the contact information of the webpage 
+
+         -- figure : it is uded to represent the self-contained content such as image , diagram , illustration
+            
+             -- figcaption : element provides a caption or description for that content  
+
+            <figure>
+            <img src="">
+            <figcaption>caption</figcaption>
+            </figure>
+
+            
+      --- iframe : is an HTML element used to display another webpage or external content inside the current webpage 
+            
+            <iframe
+                    src ="">
+            <iframe>
