@@ -382,3 +382,48 @@ Note : Border is an HTML attribute which adds the layout for the table
             <iframe
                     src ="">
             <iframe>
+
+   
+
+-----> Date: 16/12/26
+
+
+   ---- Web Accessability : 
+     
+       -- Designing  and developing a web page that can be accessed by all user even the people with disabilities  
+        
+   --- Vision disability : cannot able to see the content on the webpage 
+   --- Hearing disability : cannot able to hear all the thing 
+   -- Coginitive  disablitiy : cannot understand the complex content 
+
+
+
+   ----> ARIA : Accessable Rich internet application 
+    
+   ---- ARIA attributes helps the people to understand the elements , and interact with that elements 
+
+        ARIA-label : when the label is not clearly displayed this attribute will help to 
+                    understand the label 
+
+
+
+        ARIA-described By : When the element is not giving complete information and it has to be linked with another element 
+                            to connect the dots and provide the deatiled info about that label we use this attribe
+   
+
+   --- alt : we generally use this attribute to display a text when an img is failed to display
+             but in general you have use this attribute to give complete deatils of that image when  it is failed to display }
+              which help the Assistive tool to understnad the image 
+
+         -- NOTE: if you are display decorative image dont add deatils inside the alt attribute 
+                  leave it empty 
+   
+
+
+------> How and when extactly we use headings 
+    
+    h1 -- is genrally use for the page titles 
+    h2 -- is generally for main section titles 
+    h3 -- is generally for sub section titles 
+    h4 -- is generally for sub-sub section titles 
+    h5 -- for smaller text content 
