@@ -1,0 +1,62 @@
+
+----> Date :17/12/26 
+
+     
+   ----> CSS :   Cascading stylesheet - 1994
+     
+        ---- Styling the page (HTML pages )
+        --- Setting up the layout of the page 
+        --- specifing the positions of the HTML elements 
+
+
+---> NOTE : In CSS we are styling page , specifying the positions using the CSS properties 
+   
+      
+     ----> 3 ways of defining the CSS 
+
+
+     1. Inline css :  If you want to style a element in a unique way we gonna use Inline css 
+          Inline css is declared inside the element using the style attribute  
+
+           ex :  
+                      <p style="properties:value;"></p> 
+                
+                Note:  if you wanted to apply style to a sigle element 
+       
+     2. Internal css : If you want to style a single page then the css /style is defined inside the html 
+              head tag  using <style></style>
+
+              ex:   
+                     <head>
+                          <style>
+
+                               body{
+
+                                property : value;
+                               } 
+
+                                
+                                p{
+
+                                    property name : "Value";
+                                }
+                                                     
+                          </style>
+
+                     </head>
+
+     3. External css : If you want to apply the css / style to multiple pages 
+                        use external css and define the css in a separate later 
+                        link the file with the page 
+
+              NOTE : The css should be written in a file which is stored with .css Extentation
+
+         we use link tag to link the css source file with html page 
+
+         <link rel="stylesheet" href="paste the file address">
+         this tag must be decalred inside the head tag  
+
+
+  ----------> IN CSS the comments syntax is (/* here comments can be writtien  */)        
+                 
+     
