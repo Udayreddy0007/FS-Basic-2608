@@ -2,9 +2,100 @@
 /* declaring the styles for body */
          body{
 
-            background-color: darkorange;
+            background-color:darkkhaki;
          }  
-         
+/*          
          h1{
             color:greenyellow;
-         }
+         } */
+
+/* 
+
+ /* element selector */
+  
+ 
+   /* p{
+      color:darkblue;
+   } */ 
+
+
+   /* Class selector  */
+   
+   
+   /* .p1{
+      color:darkorange;
+   }
+   .p2{
+      color:darkorchid;
+   } */
+
+
+   /* ID selector  */
+
+     /* #p1{
+      color:red;
+     }
+     #p2{
+      color:aqua;
+     }
+     #p3{
+      color:darkmagenta;
+     }
+     #p4{
+      color:yellow;
+     }
+     #p5{
+      color:black;
+     }
+     #p6{
+      color:darkorange;
+     } */
+
+
+     /* Grouping selector  */
+
+
+     /* h1,h2,p{
+      color:red;
+     } */
+
+
+     /* Attribute selector */
+/* 
+     input[type="text"]{
+
+      border:2px solid red;
+     }
+     input[type="email"]{
+      border:5px solid blue;
+     }
+
+     input[type="password"]{
+
+      border:5px solid black;
+     } */
+
+
+   /* same style to all attribute */
+
+     /* input[type]{
+
+      border:5px solid black;
+     } */
+
+
+     /* descendant selector  */
+
+/* 
+     div p{
+
+      color:red;
+     } */
+
+
+
+/* child selector */
+
+     div > p{
+      color:red;
+     }

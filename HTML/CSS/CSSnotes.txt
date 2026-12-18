@@ -57,6 +57,139 @@
          this tag must be decalred inside the head tag  
 
 
-  ----------> IN CSS the comments syntax is (/* here comments can be writtien  */)        
+  ----------> IN CSS the comments syntax is (/* here comments can be writtien  */)   
+
+
+
+----> Date : 18/12/26
+
+  ----> Selectors  :  it select the html element to apply style by using the element name , by an id , class name 
+                     
+               
+               selector {
+
+                    property : value 
+               }
                  
+   ---- we have different type of selctors they are  
+     
+     1 . element selector : Selecting the html element by using their tag name to apply  the style  
+                    
+                    syntax :  
+                        
+                           element {
+
+                              property : value 
+                           }
+
+                    ex :  
+                           
+                           p{
+
+                              color : red ;
+                           }
+
+     2 . class selector (.)  : select the html element with the appropriate class name  
+                       to apply the styles and we ca reuse this class selector styles to multiple elements 
+
+
+               syntax  :  
+                 
+                     .classname {
+
+                         property: value;
+                     }
+
+                     ex :  
+                         
+                         .p1{
+
+                              color:blue;
+                         }
+                         .p2{
+
+                              color:yellow;
+              
+                         }
+
+     -- Note : we can write multiple class names for an html element 
+
+
+     3 . id selector(#)  : selects an element with an unique id whihc is provided by the developer  to apply the style 
+                             
+             syntax : 
+                
+                    #id{
+                         property: value ;
+
+                    }
+
+          ex :  
+                  
+                  #p1{
+                    color:red;
+                  }
+                  #p2{
+
+                    color:red;
+                  }
+             
+
+
+     4 . attribute selector  : selecting the attrribute and their values  to apply the style 
+         
+            syntax :  
+                 
+                   element[attribute]{
+                    property : value 
+                   }
+
+     5 . descendant selector (space): is used to selector is used to select all the matching element inside a specified 
+                
+                parent element , regardless of how deeply nested they are 
+
+                syntax :  
+                       
+                         
+                         parent child{
+
+                              property : value;
+                         }
+
+     6 . grouping selector (,): Selects group of elements to apply the same style 
+       
+        syntax :  
+               
+               element, element{
+
+                    property:value;
+               }
+
+               ex :  
+                    
+                    h1,h2,p{
+
+                         color:red;
+                    }
+
+     7. child selector(>)  : is used to select only the elements that are directly inisde a specified parent 
+
+         ex : parent has two childern not to their  chidern sons 
+
+                    
+               syntax : 
+
+                 parent>child {
+
+                    property: value;
+                 }
+
+                 ex :  
+                  
+                  div>p{
+
+                    color:red;
+                  }
+            
+
      
