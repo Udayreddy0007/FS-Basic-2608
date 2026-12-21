@@ -192,4 +192,41 @@
                   }
             
 
+
+----> Date : 21/12/26
+
+   --- Cascade  , specificity  ,  inhert , order , !important
+
+
+   ----> Cascade  : it is a process used by the browser to decide which css rule should be implemented for 
+                     an element 
+
+          --- if multiple CSS declarations target an HTML element 
+                the lastest declaration is applied / implemented 
+          
+  
+   ---> Specificity : which selector should be implmented at first determined by a priority matrix 
+    
+            
+            inline css   -- Very Highest specificity  - 1000
+
+            (#)id selector   -- High - 0100
+
+            . Class selector -- medium - 0010
+
+            element selector -- low  - 0001
+
+
+
+------> inhert : if developer want to apply the same properties for the child element 
+                           they use inhert as a value 
+
+                    
+
+----> !important : this is a declaration it doesnt cares about the specificity , Cascade 
+                      
+                      if any any properties value contains !important 
+                      only that property should applies 
+
+
      

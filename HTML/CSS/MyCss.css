@@ -99,3 +99,55 @@
      /* div > p{
       color:red;
      } */
+
+
+
+     /* Cascade  */
+/* 
+      p{
+      color:darkorange;
+   }
+     */
+
+    
+      /*#para{
+
+      color:darkmagenta;
+     }
+     .p1{
+
+      color:darkkhaki;
+     } */
+
+     /* p{
+      color:greenyellow;
+     } */
+
+
+
+   /* Inhert */
+
+   .parent {
+      font-family: cursive;
+   }
+
+
+   h1{
+      /* font-family:inherit; */
+      color:greenyellow;
+      background-color: darkmagenta;
+   }
+    #para{
+      color:darkorange;
+      background-color: black;
+      /* color:inherit; */
+      /* background-color: inherit; */
+   }
+   
+   p{
+      color:rgb(244,23,100) !important;
+   }
+   p{
+      color:violet !important;
+   }
+    
