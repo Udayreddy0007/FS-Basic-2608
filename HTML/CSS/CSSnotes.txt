@@ -229,4 +229,94 @@
                       only that property should applies 
 
 
+------> Date  : 22/12/26 
+
+  ---> CSS color property  : we use this property to define the text color , background color 
+                  of html elements to improve the appreance and readability 
+                     
+          
+              syntax : 
+                
+                   selector   { 
+
+                        color : vlaue ;
+                   }
+      --- CSS supports different color formates 
+          
+            -- name colours - well known color names  - red , blue , green , voilet , pink 
+           
+            -- RGB(Red , green , blue) --  the color values ranges from 0 to 255
+                   ex : 
+                        red color rgb value is   rgb(255, 0, 0);
+                        green color rgb value is rgb(0, 255, 0);
+                        blue color rgb vlaue is rgb(0, 0, 255);  
+           
+            -- RGBA(red , green , blue , alpha(0 to 1)) -- it is similar to RGB but it as additional value alpha 
+                    which adds the transparncy  value ranges from(0 to 1)
+  
+            -- HEX value : HEX stands for Hexadecimal 
+                      this value contains 6 character begins with #  
+                    each pairs ranges from (00 to FF)
+
+               ex :  
+                    #ff0000;  , #00ff00; , #0000ff;
+          
+            -- HSL : HSL stands for Hue saturation lightness 
+                 
+                 Hue :  the intensity ranges from ( 0 to 360)
+                 Saturation  :  (0% to 100%)
+                 lightness : how much amount of light or dark ( 0 to 100%);
+                 
+                 ex :    hsl(0, 100%, 50%);
+
+            -- HSLA : it as an additional transparncy value ranges from 0 to 1
+                   
+                    ex : hsl(0,100%,50%,0);
+
+
+
+
+    -----> Background property : which set apprence to the website background  
+                it can be color , image ... 
+
+
+                background-color :  which set ups the background color for a page  
+
+                             syntax :  background-color: value; 
+
+               background-image : which setup an image in the background 
+
+                         Note : the image by default repeated in the x-axis and y-axis 
+
+                            syntax : 
+
+                                   background-image : url("image/car.png");
+            background - repeat : it control the image repeation 
+
+                     syntax : 
+                           
+                                     background - repeat : no repeat - it wont repeat horizentally and vertically
+                                      background - repeat : x-axis - it repeat the image horizentally 
+                                      background - repeat : y-axis - it repeat vertically 
+          
+          background-size : to define the size of an image 
+                       
+                       syntax : 
+                                background-size: cover -- fit to the html element 
+                                background-size : contains -- fit to the element but the image may be cropped
+                                background-size: auto -- automatically browser will set the  size 
+
+           background-position : to define the position  
+
+                      syntax : 
+                                    
+                                   background-position : center  
+                                    auto  , top , bottom , left , right
+
+           background - attachment :  to control the background scroll behaviour  or fixing  it to the page 
+
+                   syntax : 
+                                background-attachment : scroll , fixed  
+
+                       
      
