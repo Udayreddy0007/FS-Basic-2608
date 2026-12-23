@@ -318,5 +318,101 @@
                    syntax : 
                                 background-attachment : scroll , fixed  
 
-                       
+
+
+
+  ----> Date : 23/12/26
+
+       ----- background shortend property : instead defining all properties seperately 
+         we will be defining every property value using a single property 
+           
+                background : colorvalue url("image address") repeat value postion value/size value  attachment value ;
+
+
+                ex :  
+                         background : red url("bg.png") no-repeat cover/center fixed
+                                  
      
+
+
+     ---- CSS gradient  : A graient is a smooth transation between two or three more colors   
+                    
+                     
+         instead of applying a single background color . we can combine multiple colors to create attractive 
+            backgrounds  
+
+     
+     CSS provides three main types of gradient   
+       
+       1. linear gradient  : creating a smooth color traniation along a straight line 
+
+          Syntax : 
+              
+                background : linear-gradient(direction , color1 , color2); 
+
+
+       2. radial gradient : creating a smooth  transition   in a circular path  
+            
+             Syntax :  
+                  
+                    background : radial-gradient (direction , color1 , color2); 
+                
+                   
+
+       3. concic gradient  : Creates a color transition  around a central point similar to the sections of a circular chart 
+         
+           Syntax :  
+                         background : conic-gradient(direction , color1 , color2); 
+       
+
+
+
+-----> CSS custom properties :(CSS variables )
+    
+       
+           ----> The css variables also called as Custom properties 
+
+----> allows us to store values in oneplace and reuse those vlaues throughout the css code 
+
+ ---- imagine we want apply a same color in 10 different areas (in HTML element)
+         
+         without css variables we need to write that color value 10 times  '
+
+         if we want to change that color blue to green we need to update the value in all 10 places  
+
+  ---- to avoid this problem  CSS provides custom properties  
+
+
+  --- we define  color once and reuse it wherever it is required  
+
+    
+
+    ----> Syntax  of CSS Variable 
+       
+         CSS variable starts with (--)
+
+
+   example :
+
+
+           :root{
+
+               --main-color:blue;
+               --text-color : orange;
+           }   
+  
+
+  --- :root selector represents the root element of the HTML document 
+
+
+  --- variables decalred inside the :root can generally accessed throughout the page  
+
+
+  --- How to Use CSS Variables ? 
+
+    we use var() function to access a css variable  
+
+    Syntax : 
+      
+        property: var(--variable-name);
+               
