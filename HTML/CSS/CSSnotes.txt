@@ -415,4 +415,108 @@
     Syntax : 
       
         property: var(--variable-name);
-               
+
+
+
+
+
+-------> Date : 24/12/26
+
+
+  ----> CSS Measurement units  
+
+    --- CSS units are used to define the size  of different HTML elements and their properities  
+
+         ex :  when designing a webpage we need to specify 
+            
+              -- Width of an element 
+              -- height of an element 
+              -- font size 
+              -- margin and padding 
+              -- space between elements  
+
+     --- CSS units are mainly divided into two categories  
+
+     1. Absolute units : represents fixed Measurement 
+
+       ex : px , cm , mm , in
+
+       1 px = 1/96th
+
+       1cm= 10mm
+
+       1in =25.4mm / 2.54cm 
+
+     2. Relative units  : depends on the another value such as parent element's size , root font size or view port dimensions 
+
+
+     ex :  % , em , rem , vw , vh , vmin , vmax 
+
+
+
+
+
+     --- pixels(px) : it is an absolute css length unit commonly used for defining fixed sizes
+
+        
+        ex : height , width , font size 
+
+
+    --- percentage (%) : it is generally calculated based on the size of the parent element 
+
+    ex : if  the parent element has a width of 500px and the child element has a width of 50% 
+
+           the child width will be 250px 
+
+
+    -- EM (em) : it is based on the Font size of the parent element when the font size property is used 
+
+
+          --- by default the browser's root font size is commonly 16px 
+
+
+          if a parent element font size is 20px and child element font size is 2em -- 40px ;
+
+
+  --- Rem(rem ) : it is also based upon the fontsize of the HTML root element 
+
+
+      ex : if the root font size is 16px 
+
+      and let say h1 element font size is 1rem --16px
+                                          1.5rem -- 24px
+
+
+
+    -- VW (View port width ) : is a visible area of the browser window 
+
+    1vw means 1% of the viewport width 
+
+    if the browser viewport width is 1000px 
+
+          1000 * 50 / 100 = 500px                                       
+
+
+     -- VH(View Port height) : 1 vh means 1% of the view port height 
+
+
+      if the  viewport height is 800px 
+
+       800 * 100/100 = 800 px ;
+
+
+
+   -- vmin(viewport minimum):
+
+      represents the smallest dimensions of the viewport of height or width 
+
+
+      1vmin means 1% of  the smaller viewport dimension 
+
+
+
+
+  -- VMax (viewport max) : 
+   represents the larger dimension of the viewport width or height 
+
+         1vmax means 1% of  the larger viewport dimension    
