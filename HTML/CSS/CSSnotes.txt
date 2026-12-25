@@ -520,3 +520,88 @@
    represents the larger dimension of the viewport width or height 
 
          1vmax means 1% of  the larger viewport dimension    
+
+
+
+---->  Date : 25/12/26
+
+
+    ----> CSS Box model : it  is a model explains how every HTML element displayed as a rectangular box on a web page 
+
+       
+       --- whenever we create an  HTML element such as h1 , div , p or img the browser by default treat it as a box 
+
+
+
+--- every box consists of four main parts 
+
+  -- content  :  is the actual information displayed inside the HTML element 
+   
+            it can be : text , image , videos , other HTML elements 
+     
+     we can control the content area 
+      
+      height , width property 
+      
+  -- padding :  padding is the space btw the content and the border of an element 
+
+          -- in simple terms padding creates internal space inside an element 
+
+     padding : 20px ;
+     padding : 20px(top and bottom) 10px(left and right )
+     padding : 20px  10px  20px  15px ;  
+     
+     direction is TOP -> Right -> Bottom -> Left 
+
+     padding applies 20px of space on all four sides of the content 
+
+     top , right , bottom , left 
+
+     -- text moves away from the broder 
+     -- background color alos cover the padding area 
+
+         
+  -- border  : A border property is the boundary surrounding the content and padding of an element 
+     
+      we use broder to create outlines around the elements
+
+      border : border thickness  border style border color ;
+
+      ex : border :  2px solid red;
+
+    2px -- is visible thickness 
+    5px -- is darker 
+    15px -- more darker and thick 
+
+
+    --  border styles : solid , dashed , dotted , double 
+
+
+    ---> borders to individual directions
+
+    border-top , border-bottom , border-right , border-left
+
+
+  -- margin  : is the space otside an elements border 
+
+    
+      --- it is used to create space btw two or more HTML elements 
+
+
+      margin : 10px; --- applied margin on all four directions of an element 
+
+      marign-top  , margin-bottom , margin-right , margin-left 
+
+
+----> If you want to remove margin for all elements in a html page instead of select the elements separately 
+      we can use universal selctor which select all the elements 
+
+      syntax :
+                *{
+
+                    margin:0;
+                }
+
+---> text-align property is used to align the content in the center , end , start
+
+            text-align:value;
