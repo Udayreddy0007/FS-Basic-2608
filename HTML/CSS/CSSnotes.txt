@@ -605,3 +605,76 @@
 ---> text-align property is used to align the content in the center , end , start
 
             text-align:value;
+
+
+
+
+
+----------> Date : 28/12/26
+
+
+  -----> Display property  : This property is used to control the apperance of HTML elements  on a webpage 
+
+    ---- How it is used 
+
+     -- How an HTML element is appeared 
+     -- How much space an element occupies 
+     -- whether an element displayed or not 
+
+
+  ----> There 4 main values 
+
+     -- block  : here the element  will be displayed on new line treated as block level element 
+               even though the element content is less it occupies full width of it's parent element 
+
+               Note : width and height is controlled 
+
+ ex : block level elements are div , h1 to h6 , header , section 
+
+     -- in-line : here the elements are displayed in a same line 
+     and in-line elements occupies only their content space 2
+
+     Note : we can controll the  Horizental,vertical padding 
+
+     ex : span . a , em , label 
+
+     -- in-line and block  : it combine block and line elements and the elements are displayed like in line elements 
+
+           here vertical margin or padding is not controlled and also height and width not controlled 
+
+
+     -- none : if an element  is displayed as none it is hidden on the webpage 
+             that element space is removed and occupied by other elements 
+             
+             -- that element is removed from the page 
+
+          
+
+     ---> Visibility property : this property controls the Visibility of an HTML element 
+
+        it has two values 
+
+        --visible : the element displayed on the page  
+
+       -- hidden : if the element Visibility value is hidden that element space is reserved  and not occupied by other elements 
+
+    
+
+
+------> Overflow : this property control the content how it is displayed if the content more than the specified size 
+
+
+  ---- imagine a  container with fixed size and height but the text is larger than the specified size 
+             by default that content is exceed display on the boundaries of an Element 
+
+    the values of overflow property are 
+
+    -- visible : by default the content is display on the bounderies of an HTML if it's exceeded 
+
+    -- auto : the auto value controls the content apperance according to the Element size and if needed it adds the scroll 
+           behaviour if the text is large 
+
+    -- scroll : adds the scroll functionality if the content is larger than  the element size 
+
+    -- hidden  : it removes the exceeded content area cropped and only the content that is fixed inside the bbox
+              is displayed 
