@@ -765,4 +765,35 @@
 
 
 ------> Note : Z-index values can be only controlled with the position property remember
- 
+
+
+-----> Date : 30/12/26
+
+----> TextDecorative property  :
+
+
+     --->  Text-Decorative property : is used to decorate the text 
+                   it display the line above the text , below the text , through the text 
+     
+
+ ---> Additional prpoerties of text-decoration 
+
+    -- text-decoration-style : to add a style to the lines --- wavy , dotted , dashed , double , solid
+
+    --- text-decoration-color: to add color to the lines 
+    
+    -- text-decoration-thickness : to increase the thickness of a line
+
+    -- text- transform : which will change visual appearence of the text not the original text on the HTML 
+
+
+
+----> Font Properties : 
+
+   --- font-family : is used to  change the  typeface of the displayed font 
+
+     
+     --- visit this site get more font families 
+     
+        https://fonts.google.com/
+               

@@ -1,0 +1,15 @@
+
+
+----> Date : 30/12/26
+
+
+---> CSS Flex Box : it is CSS layout model used to control the items vertically (cross axis(top-bottom)) and Horizentally(main axis(left-right))
+
+    
+    ---- this flex box is divided into two things 
+
+
+1. Flex container  : it is called parent element  which is defined as display:flex the direct childs displayed 
+                    horizentally (from left to right) by default 
+
+2.Flex items
