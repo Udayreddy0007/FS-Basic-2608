@@ -8,8 +8,82 @@
     
     ---- this flex box is divided into two things 
 
+----> Date : 31/12/26
+
 
 1. Flex container  : it is called parent element  which is defined as display:flex the direct childs displayed 
                     horizentally (from left to right) by default 
 
-2.Flex items
+        --- flex container controll the layout of the flex items 
+
+
+ ----> Main axis : flex items arranged horizentally inside a container from left to right 
+                   by default when its parent element is displayed as flex 
+
+
+-----> Cross axis : it is perpendicular to the main axis basically the items that are arranged from the
+                    (top-bottom) -- vertically 
+
+    
+---- Properties that are defined for the flex container :
+
+          
+    --- flex-direction: this property controlls the directions of the items inside the flex container 
+                       
+            values are 
+
+            row : by default the items are distributed along the main-axis (left -right)
+            
+            row-reverse: arranging the items from right to left
+
+            column : arranging the items from the top to bottom
+
+            column-reverse: arranging the items from the bottom -to-top 
+
+
+    --- justify-content : it specifies the distribution of flex items along the main axis  
+
+           values are : 
+
+           flex-start :align the items from the main-axis start 
+           flex-end : align the items  at  end of the main-axis 
+            center : align the items at the center of the main-axis 
+            space-around : provinding the spaces around the flex 
+            space-evenly: providing the equal space btw the item also at the end and beginning 
+            space-between: equal space btw the items 
+
+ 
+    --- align-items : it controlls alignment of the flex items along the cross axis  
+
+    ---- flex-wrap:it specifies where should the flex items fill  in a single line or multiple lines when there is  insufficient space 
+
+               --- no-wrap 
+               -- wrap 
+               -- wrap-reverse        
+
+
+                   
+
+2.Flex items  : it is an individual item inside the container 
+
+ 
+ --- properties defined  inside the child elements 
+
+ -- order : in which order that an item is positioned 
+    
+     we can define order of an element passsing +ve /-ve values 
+
+     --  if an item order is high it is positioned relative to the other item later  
+     -- if an item order is negative it is positioned relative to other item earlier 
+
+    
+---- flex-grow : it controll the size of an item  if the height and width is not defined for an item 
+                  the item gonna grow inside that container available space 
+
+
+---- align-self : this property controls the alignment of individual items and also overrides the parent element 
+                   align-item property 
+
+--- align-content : it controls the spacing , alignment of the individual items inside the container 
+
+--- flex-shrink : it controls the size of an individual item when there is insufficient space 
