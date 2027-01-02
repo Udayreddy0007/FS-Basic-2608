@@ -1,0 +1,134 @@
+
+------> Date : 02/01/27
+
+
+-----> What is CSS Grid Layout ? 
+
+   ---- it is used to arrange HTML elements in a two dimensional layout (into rows or column )
+
+   --- CSS grid gonna help us to create a webpage layout  using both horizental and vertical arrangements 
+
+--- with Grid , we can control 
+ 
+    --- Number of columns 
+    -- Number of rows 
+    -- width of the columns 
+    -- height of the rows 
+    -- space btw rows and columns 
+    -- postion of an element inside the layout
+    -- overall webpage structure 
+
+
+---> Why do we use  ?
+
+----- Header at top 
+--- sidebar on the left 
+-- main content in the center 
+-- ad section on the right 
+-- footer at the bottom
+
+
+----- instead of manually positioning every element we can use grid to create this complete layout 
+
+
+-----> To understand the grid properties we should understand two important terms 
+
+1. Grid-container  : is the parent  HTML  element to which we apply  property display:grid 
+
+
+   NOTE : By default . grit items are placed in a single column when no columns are explicitly defined 
+
+
+
+  ---- properties that are declared inside the grid container 
+
+  --- grid-template-column : used to define the no columns and theirs width  on a grid container 
+
+       
+           grid-template-columns: 200px 200px; 
+
+           --- 2 columns has equal width of 200px 
+
+
+           grid-template-columns : 1fr   1fr;
+
+           
+
+            --- fr stands for fractional unit 
+             
+             it distributes  the available space in the grid container into  proportional portions 
+
+    grid-template-columns : 50% 50%;
+
+             -- two columns each receive 50% of the grid's container width 
+
+    
+
+    -------> repeat function : is used to avoid writing the same columns or row values multiple times 
+              
+                ---- ex : i want to create 5 columns each column should occupy 1fr width 
+
+                -- with out repeat function 
+
+                    grid-template-columns : 1fr   1fr  1fr 1fr 1fr ;
+
+               -- with repeat function 
+
+                grid-template-columns : repeat(5,1fr);
+
+    
+
+    -----> grid-template-row : used to define the no of rows needed  and defining the heights of the rows 
+     
+                  -- grid rows are  horizontal divisions inside a grid container 
+
+                
+                grid-template-row : 100px 200px 150px;
+
+                ---- three rows with different heights --- frst row -- 100px height , second -- 200px , 3rd row -- 150px 
+
+
+    
+    ------> gap : creates space btw grid rows and columns 
+                    
+            
+              gap:20px; 
+
+
+              here 20px of space is created btw the grid items in  both directions 
+
+        
+    
+    ------> grid-template-area : this property is the most useful feature of the CSS grid 
+
+              
+              --- allow us to create a web page  layout  by assigning names to the different grid section 
+
+                 
+                     grid-template-columns : 1fr   1fr  1fr;
+                      grid-template-row : 1fr   1fr ;
+
+                      grid-template-area: 
+                                               "header header header "
+                                               " sidebar main right "
+                                               "footer footer footer"
+
+    ----- ex :  
+                    imagine we are creating a webpage 
+                
+        
+             --- Header 
+             --- sidebar 
+             --- main content 
+             -- right section 
+             -- footer 
+
+
+               
+                                         
+
+2. Grid-items  : Are the direct child elements inside a grid container 
+
+
+
+ 

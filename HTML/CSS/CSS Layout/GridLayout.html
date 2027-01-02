@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout</title>
+
+    <style>
+
+        .container{
+            display:grid;
+            /* height:100vh;
+            width:100vw; */
+            /* grid-template-columns:1fr 1fr; */
+             grid-template-columns : 1fr 1fr 1fr;
+             grid-template-rows:100px 50px 300px;
+             grid-template-areas:"box1 box1 box1";
+             /* gap:20px; */
+        }
+        .box{
+            background-color:lightcyan;
+            padding:20px;
+            border:2px solid black;
+        }
+        .box1{
+
+              grid-area: box1;
+              background-color: red;
+             text-align: center;
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="box1">Header</div>
+        <div class="box">Box2</div>
+        <div class="box">Box3</div>
+        <div class="box">Box4</div>
+         <div class="box">Box4</div>
+        
+          <div class="box">Box5</div>
+        
+           <div class="box">Box6</div>
+            <div class="box">Box7</div>
+             <div class="box">Box8</div>
+        
+
+        
+        
+    </div>
+</body>
+</html>
